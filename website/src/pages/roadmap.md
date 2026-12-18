@@ -28,7 +28,7 @@ skirmish, then the whole game.
 A second way to play on the same rules, maps and art, built for current hardware:
 
 - maps with no fixed size limit, starting at about ten times the largest original map area;
-- up to 64 human and computer players;
+- up to 128 human and computer players;
 - simulation spread across CPU cores, and a GPU renderer;
 - Modern games do not need to match the original frame for frame, and do not use original saves or
   network play.
