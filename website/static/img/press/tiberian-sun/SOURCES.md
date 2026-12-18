@@ -15,3 +15,8 @@ changed.
 | westwood-logo.png | 3282 x 900 | 600 x 114 | https://static.wikia.nocookie.net/cnc_gamepedia_en/images/6/6c/Wslogo4c.png/revision/latest?cb=20230727135356 |
 | ts-boxart.png | 2675 x 3075 | 640 x 736 | https://static.wikia.nocookie.net/cnc_gamepedia_en/images/5/59/Tsuncove.png/revision/latest?cb=20230727133312 |
 | cabal.png | 480 x 480 | 480 x 480 | https://static.wikia.nocookie.net/cnc_gamepedia_en/images/f/f3/Cabaal.png/revision/latest?cb=20230727135125 |
+| ts-icon.png | 307 x 145 | 297 x 145 | https://static.wikia.nocookie.net/cnc_gamepedia_en/images/b/bd/CNCTS-gameicon.png/revision/latest |
+| firestorm-logo.png | 1566 x 847 | 1200 x 619 | https://static.wikia.nocookie.net/cnc_gamepedia_en/images/0/07/CNCTSFS_Logo.png/revision/latest |
+
+ts-icon.png and firestorm-logo.png came with a transparent background; they were only cropped to the
+artwork and scaled down.
