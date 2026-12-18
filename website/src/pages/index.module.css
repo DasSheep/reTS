@@ -1,0 +1,24 @@
+.hero {
+  padding: 5rem 1rem 4rem;
+  text-align: center;
+  color: #fff;
+  background:
+    linear-gradient(rgba(12, 12, 14, 0.72), rgba(12, 12, 14, 0.9)),
+    url('/img/shots/tiberian-sun-grand-canyon-wide.png') center / cover no-repeat;
+  image-rendering: pixelated;
+}
+.heroInner { max-width: 46rem; margin: 0 auto; }
+.wordmark { width: min(22rem, 80%); margin-bottom: 1.5rem; }
+.tagline { font-size: 1.35rem; line-height: 1.5; margin-bottom: 2rem; }
+.buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; }
+.pillar { padding: 1.25rem; border-radius: 0.5rem; background: var(--ifm-color-emphasis-100); }
+.pillar h3 { color: var(--ifm-color-primary); }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); gap: 1.25rem; }
+.figure { margin: 0; }
+.figure img { width: 100%; border-radius: 0.4rem; display: block; }
+.figure figcaption { font-size: 0.85rem; color: var(--ifm-color-emphasis-700); margin-top: 0.4rem; }
+.small { font-size: 0.9rem; color: var(--ifm-color-emphasis-700); }
+.docCard { display: block; padding: 1.25rem; border-radius: 0.5rem; background: var(--ifm-color-emphasis-100); color: inherit; border: 1px solid transparent; }
+.docCard:hover { text-decoration: none; color: inherit; border-color: var(--ifm-color-primary); }
+.docCard h3 { color: var(--ifm-color-primary); }

@@ -1,0 +1,137 @@
+{
+ "asOf": "2026-12-18",
+ "tsfs": {
+  "percent": 100,
+  "ported": 4519,
+  "partial": 0,
+  "inScope": 4519
+ },
+ "framesMatched": 31137,
+ "milestones": [
+  {
+   "id": "M1",
+   "title": "Map drawing",
+   "blurb": "Terrain, shroud and map features drawn as the original draws them.",
+   "state": "done",
+   "percent": 100,
+   "retailChecks": {
+    "exact": 7,
+    "total": 7
+   }
+  },
+  {
+   "id": "M2",
+   "title": "Objects drawn",
+   "blurb": "Buildings, units, overlays and animations on the map.",
+   "state": "done",
+   "percent": 100,
+   "retailChecks": {
+    "exact": 15,
+    "total": 15
+   }
+  },
+  {
+   "id": "M3",
+   "title": "Simulation",
+   "blurb": "The game rules running headless, checked frame by frame against the original.",
+   "state": "open",
+   "percent": 100,
+   "retailChecks": {
+    "exact": 3,
+    "total": 4
+   },
+   "note": "Being checked again: routines marked as ported by hand are compared with the original once more, and long games are played against the original game."
+  },
+  {
+   "id": "M4",
+   "title": "Playable Tiberian Sun and Firestorm",
+   "blurb": "Skirmish and campaign playable from the menu to the score screen.",
+   "state": "done",
+   "percent": 100,
+   "retailChecks": {
+    "exact": 19,
+    "total": 19
+   }
+  },
+  {
+   "id": "M5",
+   "title": "Red Alert 2 and Yuri's Revenge",
+   "blurb": "The same engine running RA2 and YR.",
+   "state": "open",
+   "percent": null,
+   "retailChecks": {
+    "exact": 0,
+    "total": 0
+   },
+   "parts": [
+    {
+     "id": "M5a",
+     "title": "Maps drawn",
+     "state": "open"
+    },
+    {
+     "id": "M5b",
+     "title": "Objects and sidebar drawn",
+     "state": "open"
+    },
+    {
+     "id": "M5c",
+     "title": "Skirmish simulation, checked frame by frame",
+     "state": "open"
+    },
+    {
+     "id": "M5d",
+     "title": "Playable skirmish",
+     "state": "open"
+    },
+    {
+     "id": "M5e",
+     "title": "The whole game: campaigns, movies, saving, network play",
+     "state": "open"
+    }
+   ]
+  }
+ ],
+ "m4Items": [
+  {
+   "item": "Game clock, window and scrolling",
+   "state": "done"
+  },
+  {
+   "item": "Mouse, selection and orders",
+   "state": "done"
+  },
+  {
+   "item": "Sidebar, radar and building placement",
+   "state": "done"
+  },
+  {
+   "item": "Sound, unit voices and music",
+   "state": "done"
+  },
+  {
+   "item": "Skirmish setup, victory, score and restart",
+   "state": "done"
+  },
+  {
+   "item": "Campaign flow (briefings, map choice, carry-over)",
+   "state": "done"
+  },
+  {
+   "item": "Movies",
+   "state": "done"
+  },
+  {
+   "item": "Options, saving and loading",
+   "state": "done"
+  },
+  {
+   "item": "Random maps",
+   "state": "done"
+  },
+  {
+   "item": "Network play and replays",
+   "state": "done"
+  }
+ ]
+}

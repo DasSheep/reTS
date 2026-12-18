@@ -1,0 +1,10 @@
+.banner {
+  position: fixed; bottom: 1rem; left: 50%; transform: translateX(-50%);
+  width: min(40rem, calc(100% - 2rem)); z-index: 1000;
+  display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;
+  padding: 0.9rem 1.1rem; border-radius: 0.5rem;
+  background: var(--ifm-background-surface-color); box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--ifm-color-emphasis-300);
+}
+.banner p { margin: 0; flex: 1 1 18rem; font-size: 0.9rem; }
+.buttons { display: flex; gap: 0.5rem; }

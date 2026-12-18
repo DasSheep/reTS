@@ -1,0 +1,32 @@
+---
+title: Status
+description: Where the reTS engine stands, milestone by milestone.
+hide_table_of_contents: true
+---
+
+import { Headline, Milestones, CurrentWork, AsOf } from '@site/src/components/Status';
+
+# Status
+
+<Headline />
+
+*The figures, milestone states and work list below are generated from the project's tracker; last updated <AsOf />.*
+
+## How progress is measured
+
+A part of the engine counts as ported only when it is written, wired in and traced to the original
+behavior it reproduces. A milestone counts as done only when every comparison with the original game
+for that milestone matches exactly: the same pixels for drawing, the same game-state checksum on
+every frame for the simulation. Scaffolding and partial work do not count.
+
+## Milestones
+
+<Milestones />
+
+## Playable Tiberian Sun and Firestorm
+
+<CurrentWork />
+
+You can play it in your browser at [rets-web.dassheep.tech](https://rets-web.dassheep.tech).
+Red Alert 2 and Yuri's Revenge are being built on the same engine now, and after them comes the Modern
+mode. See the [roadmap](/roadmap).

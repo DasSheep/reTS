@@ -1,0 +1,8 @@
+{
+  "label": "Developer guides",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "How to build, run, test and contribute to the reTS engine: build from source, running the game, the test suite, code conventions and the contribution workflow."
+  }
+}
