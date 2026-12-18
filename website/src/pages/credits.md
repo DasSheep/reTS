@@ -3,6 +3,8 @@ title: Credits
 description: Westwood Studios made these games. reTS exists because of their work.
 ---
 
+import PressArt from '@site/src/components/PressArt';
+
 # Credits
 
 ## Westwood Studios
@@ -12,6 +14,8 @@ description: Westwood Studios made these games. reTS exists because of their wor
 *Westwood Studios logo. Official Westwood Studios press art. © Electronic Arts Inc.*
 
 reTS exists because of **Westwood Studios**, who created every game it runs.
+
+<PressArt width="13rem" items={[{ file: 'command-and-conquer/cnc-td-logo.png', alt: 'Command & Conquer logo (1995)' }]} />
 
 Founded in Las Vegas in 1985 by Brett Sperry and Louis Castle, Westwood defined
 the real-time strategy genre with *Dune II* and then *Command & Conquer*. The
@@ -36,8 +40,8 @@ Thank you.
 
 ## Press art
 
-The Tiberian Sun box art, the Tiberian Sun, GDI, Nod and Westwood Studios logos and the CABAL
-artwork shown on this site and in the reTS web client are official Westwood Studios press
+The Command & Conquer, Tiberian Sun, Firestorm, Red Alert 2, Yuri's Revenge, GDI, Nod and Westwood
+Studios logos, the Tiberian Sun box art and the CABAL artwork shown on this site and in the reTS web client are official Westwood Studios press
 material, © Electronic Arts Inc. They are shown with credit to identify the games and are not
 part of reTS.
 

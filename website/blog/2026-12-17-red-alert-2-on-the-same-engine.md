@@ -6,12 +6,16 @@ authors: [rets-team]
 tags: [status, red-alert-2, yuris-revenge]
 ---
 
+import PressArt from '@site/src/components/PressArt';
+
 Work on Red Alert 2 and Yuri's Revenge started this week. They are not a separate program: they run
 on the same engine as Tiberian Sun and Firestorm.
 
 <!-- truncate -->
 
 ## One engine, four games
+
+<PressArt width="13rem" stack items={[{ file: 'red-alert-2/ra2-icon.png', alt: 'Command & Conquer: Red Alert 2' }, { file: 'red-alert-2/yr-logo.png', alt: "Command & Conquer: Yuri's Revenge" }]} />
 
 Red Alert 2 grew out of Tiberian Sun, but by the time it shipped most of the shared parts had changed:
 objects carry different data, things happen in a different order, and every such change moves the

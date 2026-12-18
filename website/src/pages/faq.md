@@ -16,7 +16,7 @@ the [devblog](/devblog) will announce it. See [For players](https://github.com/D
 
 ## What will I need?
 
-<PressArt width="9rem" items={[{ file: 'ts-boxart.png', alt: 'Command & Conquer: Tiberian Sun box art' }]} />
+<PressArt width="9rem" items={[{ file: 'tiberian-sun/ts-boxart.png', alt: 'Command & Conquer: Tiberian Sun box art' }]} />
 
 Your own copy of the game data. reTS ships no game files of any kind: no art, sound, music, video,
 maps or rules. Tiberian Sun and Firestorm were made freeware by EA in 2010; Red Alert 2 and Yuri's

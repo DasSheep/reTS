@@ -11,7 +11,7 @@ reTS is built in a fixed order: each step has to be right before the next one st
 
 ## 1. Classic Tiberian Sun and Firestorm (now)
 
-<PressArt width="14rem" items={[{ file: 'ts-logo.png', alt: 'Command & Conquer: Tiberian Sun' }]} />
+<PressArt width="14rem" items={[{ file: 'tiberian-sun/firestorm-logo.png', alt: 'Command & Conquer: Tiberian Sun Firestorm' }]} />
 
 The original games, reproduced exactly: rules, timing, drawing, sound and interface. Tiberian Sun and
 Firestorm stay separate profiles, because they really do differ. The whole game is playable, from the
@@ -21,6 +21,8 @@ a sidebar that scales apart from the battlefield, for phones, tablets and large 
 [Status](/status).
 
 ## 2. Classic Red Alert 2 and Yuri's Revenge (started)
+
+<PressArt width="14rem" stack items={[{ file: 'red-alert-2/ra2-icon.png', alt: 'Command & Conquer: Red Alert 2' }, { file: 'red-alert-2/yr-logo.png', alt: "Command & Conquer: Yuri's Revenge" }]} />
 
 The same engine with the RA2 and YR profiles. Shared behavior stays shared, and real differences
 between the games are kept. Work started in December 2026, in the same order as Tiberian Sun: maps,

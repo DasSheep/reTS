@@ -15,6 +15,8 @@ Tiberian Sun and Firestorm are playable, and the first way to play them is in a 
 
 ## Play it now
 
+<PressArt width="11rem" items={[{ file: 'tiberian-sun/ts-icon.png', alt: 'Command & Conquer: Tiberian Sun' }]} />
+
 Open the page, pick Tiberian Sun, and add your game data once: the freeware release from 2010, a
 download link you already have, or your own discs or installed game. reTS keeps that data in your
 browser's own storage on your device and uploads it nowhere. Then press Play, and the original menus
@@ -24,7 +26,7 @@ The [players' guide](https://github.com/DasSheep/reTS/wiki/For-players) has the 
 
 ## What is playable
 
-<PressArt width="13rem" items={[{ file: 'gdi.png', alt: 'GDI logo' }, { file: 'nod.png', alt: 'Brotherhood of Nod logo' }]} />
+<PressArt width="13rem" items={[{ file: 'tiberian-sun/gdi.png', alt: 'GDI logo' }, { file: 'tiberian-sun/nod.png', alt: 'Brotherhood of Nod logo' }]} />
 
 The classic game, from the menus to the score screen: skirmish, both campaigns with their movies,
 saving and loading, and random maps, with the sidebar, radar, voices and music. Network play by IP
