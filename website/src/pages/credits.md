@@ -7,6 +7,10 @@ description: Westwood Studios made these games. reTS exists because of their wor
 
 ## Westwood Studios
 
+<img src="/img/press/tiberian-sun/westwood-logo.png" alt="Westwood Studios logo" width="200" />
+
+*Westwood Studios logo. Official Westwood Studios press art. © Electronic Arts Inc.*
+
 reTS exists because of **Westwood Studios**, who created every game it runs.
 
 Founded in Las Vegas in 1985 by Brett Sperry and Louis Castle, Westwood defined
@@ -29,6 +33,13 @@ copy of the games.
 
 Westwood closed in 2003. Its games are still played, modded and loved today.
 Thank you.
+
+## Press art
+
+The Tiberian Sun box art, the Tiberian Sun, GDI, Nod and Westwood Studios logos and the CABAL
+artwork shown on this site and in the reTS web client are official Westwood Studios press
+material, © Electronic Arts Inc. They are shown with credit to identify the games and are not
+part of reTS.
 
 ## Publisher
 

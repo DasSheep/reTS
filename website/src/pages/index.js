@@ -13,6 +13,15 @@ const SHOTS = [
   ['tiberian-sun-grand-canyon-wide', 'Tiberian Sun, Grand Canyon: a GDI base above the road and river bridge, 1920×1080.'],
 ];
 
+// Official Westwood Studios press art for Tiberian Sun, credited to its owners in every caption.
+const PRESS = '/img/press/tiberian-sun';
+const TS_ART = [
+  ['gdi', 'GDI', 'The Global Defense Initiative.', 'GDI logo'],
+  ['nod', 'Brotherhood of Nod', 'Kane\'s Brotherhood of Nod.', 'Brotherhood of Nod logo'],
+  ['cabal', 'CABAL', 'The Computer Assisted Biologically Augmented Lifeform, Nod\'s AI.', 'CABAL, the Nod AI'],
+];
+const PRESS_CREDIT = 'Official Westwood Studios press art. © Electronic Arts Inc.';
+
 const DOCS = [
   { title: 'Build and run', href: 'https://github.com/DasSheep/reTS/wiki/Build-from-source', body: 'Prerequisites, building the client from source, running it against your game data, and testing.' },
   { title: 'Architecture', href: 'https://github.com/DasSheep/reTS/wiki/Architecture-overview', body: 'How the engine is put together: crates, modules, the game loop, determinism, content loading and rendering.' },
@@ -63,6 +72,32 @@ export default function Home() {
           ))}
         </section>
 
+        <section className={`margin-vert--xl ${styles.game}`}>
+          <figure className={styles.boxart}>
+            <img src={`${PRESS}/ts-boxart.png`} alt="Command & Conquer: Tiberian Sun box art" loading="lazy" />
+            <figcaption>Tiberian Sun box art. {PRESS_CREDIT}</figcaption>
+          </figure>
+          <div className={styles.gameWords}>
+            <img src={`${PRESS}/ts-logo.png`} alt="Command & Conquer: Tiberian Sun" className={styles.gameLogo} />
+            <p>
+              The Second Tiberium War, 2030. GDI and the Brotherhood of Nod fight over a world Tiberium is
+              remaking, and with Firestorm the Nod AI CABAL turns on both. Tiberian Sun and Firestorm are
+              the first games reTS plays end to end.
+            </p>
+            <div className={styles.factions}>
+              {TS_ART.map(([file, name, body, alt]) => (
+                <figure key={file} className={styles.faction}>
+                  <img src={`${PRESS}/${file}.png`} alt={alt} loading="lazy" />
+                  <figcaption><strong>{name}</strong> {body}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <p className={styles.small}>
+              Box art, logos and CABAL: {PRESS_CREDIT} Shown with credit; they are not part of reTS.
+            </p>
+          </div>
+        </section>
+
         <section className="margin-vert--xl">
           <h2>Documentation</h2>
           <div className={styles.pillars}>
@@ -109,7 +144,12 @@ export default function Home() {
           </p>
         </section>
 
-        <section className="margin-vert--xl">
+        <section className={`margin-vert--xl ${styles.westwood}`}>
+          <figure className={styles.westwoodLogo}>
+            <img src={`${PRESS}/westwood-logo.png`} alt="Westwood Studios logo" loading="lazy" />
+            <figcaption>Westwood Studios logo. {PRESS_CREDIT}</figcaption>
+          </figure>
+          <div>
           <h2>Made by Westwood</h2>
           <p>
             Tiberian Sun, Firestorm, Red Alert 2 and Yuri's Revenge were created by Westwood Studios
@@ -117,12 +157,13 @@ export default function Home() {
             the art, music and voices you see and hear are theirs, loaded from your own copy of the
             games. <Link to="/credits">Credits</Link>
           </p>
+          </div>
         </section>
 
         <section className="margin-vert--xl">
           <h2>What you need</h2>
           <p>
-            reTS ships no game code or assets. To play, you need your own copy of the
+            The reTS engine ships no game code or assets. To play, you need your own copy of the
             games. Tiberian Sun and Firestorm were made freeware by EA in 2010. Play in your browser at{' '}
             <a href="https://rets-web.dassheep.tech">rets-web.dassheep.tech</a>; desktop builds will follow, and
             the <Link to="/devblog">devblog</Link> will announce them.
