@@ -13,9 +13,9 @@ const SHOTS = [
   ['tiberian-sun-grand-canyon-wide', 'Tiberian Sun, Grand Canyon: a GDI base above the road and river bridge, 1920×1080.'],
 ];
 
-// Official Westwood Studios press art for Tiberian Sun, credited to its owners in every caption.
+// Official Westwood Studios artwork, credited to its owners in every caption.
 const PRESS = '/img/press/tiberian-sun';
-const PRESS_CREDIT = 'Official Westwood Studios press art. © Electronic Arts Inc.';
+const PRESS_CREDIT = '© Electronic Arts Inc.';
 
 const DOCS = [
   { title: 'Build and run', href: 'https://github.com/DasSheep/reTS/wiki/Build-from-source', body: 'Prerequisites, building the client from source, running it against your game data, and testing.' },

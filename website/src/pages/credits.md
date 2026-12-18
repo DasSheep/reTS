@@ -11,7 +11,7 @@ import PressArt from '@site/src/components/PressArt';
 
 <img src="/img/press/tiberian-sun/westwood-logo.png" alt="Westwood Studios logo" width="200" />
 
-*Westwood Studios logo. Official Westwood Studios press art. © Electronic Arts Inc.*
+*Westwood Studios logo. © Electronic Arts Inc.*
 
 reTS exists because of **Westwood Studios**, who created every game it runs.
 
@@ -38,11 +38,11 @@ copy of the games.
 Westwood closed in 2003. Its games are still played, modded and loved today.
 Thank you.
 
-## Press art
+## Logos and artwork
 
 The Command & Conquer, Tiberian Sun, Firestorm, Red Alert 2, Yuri's Revenge, GDI, Nod and Westwood
-Studios logos, the Tiberian Sun box art and the CABAL artwork shown on this site and in the reTS web client are official Westwood Studios press
-material, © Electronic Arts Inc. They are shown with credit to identify the games and are not
+Studios logos, the Tiberian Sun box art and the CABAL artwork shown on this site and in the reTS web client are official Westwood Studios material,
+© Electronic Arts Inc. They are shown with credit to identify the games and are not
 part of reTS.
 
 ## Publisher

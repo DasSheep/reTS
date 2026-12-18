@@ -1,9 +1,9 @@
 import React from 'react';
 import styles from './PressArt.module.css';
 
-// Official Westwood Studios press art, placed beside the text it belongs to. Every piece carries
+// Official Westwood Studios artwork, placed beside the text it belongs to. Every piece carries
 // the same credit. `file` is relative to static/img/press/; each folder's SOURCES.md lists the sources.
-export const PRESS_CREDIT = 'Official Westwood Studios press art. © Electronic Arts Inc.';
+export const PRESS_CREDIT = 'Westwood Studios. © Electronic Arts Inc.';
 
 // Stacked items (one above the other) instead of side by side, for wide logos.
 
