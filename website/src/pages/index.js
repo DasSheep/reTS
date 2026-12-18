@@ -14,10 +14,10 @@ const SHOTS = [
 ];
 
 const DOCS = [
-  { title: 'Build and run', to: '/docs/guides/build-from-source', body: 'Prerequisites, building the client from source, running it against your game data, and testing.' },
-  { title: 'Architecture', to: '/docs/architecture/overview', body: 'How the engine is put together: crates, modules, the game loop, determinism, content loading and rendering.' },
-  { title: 'Engine Reference', to: '/reference/intro', body: 'Exactly how the engine behaves, system by system, with what is confirmed for each game.' },
-  { title: 'For AI agents', to: '/docs/ai/using-these-docs', body: 'llms.txt, every page as markdown, status as JSON, and the MCP gateway into the engine.' },
+  { title: 'Build and run', href: 'https://github.com/DasSheep/reTS/wiki/Build-from-source', body: 'Prerequisites, building the client from source, running it against your game data, and testing.' },
+  { title: 'Architecture', href: 'https://github.com/DasSheep/reTS/wiki/Architecture-overview', body: 'How the engine is put together: crates, modules, the game loop, determinism, content loading and rendering.' },
+  { title: 'Engine Reference', href: 'https://github.com/DasSheep/reTS/wiki/Engine-Reference', body: 'Exactly how the engine behaves, system by system, with what is confirmed for each game.' },
+  { title: 'For AI agents', href: 'https://github.com/DasSheep/reTS/wiki/For-AI-agents', body: 'The whole wiki as a git repository of markdown, status as JSON, and the MCP gateway into the engine.' },
 ];
 
 const PILLARS = [
@@ -48,7 +48,7 @@ export default function Home() {
           </p>
           <div className={styles.buttons}>
             <a className="button button--primary button--lg" href="https://rets-web.dassheep.tech">Play in your browser</a>
-            <Link className="button button--secondary button--lg" to="/docs/intro">Read the docs</Link>
+            <a className="button button--secondary button--lg" href="https://github.com/DasSheep/reTS/wiki">Read the docs</a>
             <Link className="button button--secondary button--lg" to="/status">Where it stands</Link>
           </div>
         </div>
@@ -67,10 +67,10 @@ export default function Home() {
           <h2>Documentation</h2>
           <div className={styles.pillars}>
             {DOCS.map((d) => (
-              <Link key={d.to} to={d.to} className={styles.docCard}>
+              <a key={d.href} href={d.href} className={styles.docCard}>
                 <h3>{d.title}</h3>
                 <p>{d.body}</p>
-              </Link>
+              </a>
             ))}
           </div>
         </section>

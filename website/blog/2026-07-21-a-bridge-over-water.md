@@ -8,7 +8,7 @@ last_verified: 2026-07-21
 ---
 
 :::note Archived post
-Written in July 2026, before reTS moved to its current native engine. It describes the project's earlier approach, and some details have since been corrected. The [Engine Reference](/reference/intro) reflects the current engine.
+Written in July 2026, before reTS moved to its current native engine. It describes the project's earlier approach, and some details have since been corrected. The [Engine Reference](https://github.com/DasSheep/reTS/wiki/Engine-Reference) reflects the current engine.
 :::
 
 March a column of tanks across a bridge in Red Alert 2 and they cross without

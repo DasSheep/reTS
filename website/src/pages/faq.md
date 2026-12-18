@@ -10,7 +10,7 @@ description: Can I play reTS, what do I need, and what it is not.
 Yes, Tiberian Sun and Firestorm, in your browser at
 [rets-web.dassheep.tech](https://rets-web.dassheep.tech): skirmish, both campaigns, saving and random
 maps. Network play works in the engine but not yet in the browser. You add your own game data once. There is no desktop download yet;
-the [devblog](/devblog) will announce it. See [For players](/docs/users/overview).
+the [devblog](/devblog) will announce it. See [For players](https://github.com/DasSheep/reTS/wiki/For-players).
 
 ## What will I need?
 

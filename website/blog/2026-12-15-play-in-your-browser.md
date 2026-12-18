@@ -18,7 +18,7 @@ download link you already have, or your own discs or installed game. reTS keeps 
 browser's own storage on your device and uploads it nowhere. Then press Play, and the original menus
 open. The page can be installed as an app, and it starts without a network connection after that.
 
-The [players' guide](/docs/users/overview) has the details.
+The [players' guide](https://github.com/DasSheep/reTS/wiki/For-players) has the details.
 
 ## What is playable
 

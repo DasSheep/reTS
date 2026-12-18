@@ -36,7 +36,7 @@ hardware: much larger maps, up to 64 players, and the simulation spread across C
 ## The old posts and the Engine Reference
 
 Some earlier devblog posts stay up as an archive, each marked as written under the project's
-earlier approach. The [Engine Reference](/reference/intro) is back: every page has been re-checked
+earlier approach. The [Engine Reference](https://github.com/DasSheep/reTS/wiki/Engine-Reference) is back: every page has been re-checked
 against the current engine, corrected where the old text was wrong, and now says per game what is
 confirmed.
 

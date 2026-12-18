@@ -8,7 +8,7 @@ last_verified: 2026-07-15
 ---
 
 :::note Archived post
-Written in July 2026, before reTS moved to its current native engine. It describes the project's earlier approach, and some details have since been corrected. The [Engine Reference](/reference/intro) reflects the current engine.
+Written in July 2026, before reTS moved to its current native engine. It describes the project's earlier approach, and some details have since been corrected. The [Engine Reference](https://github.com/DasSheep/reTS/wiki/Engine-Reference) reflects the current engine.
 :::
 
 “Can this house build this unit?” looks like a yes-or-no question. In Yuri's

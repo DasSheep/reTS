@@ -8,7 +8,8 @@
   <a href="https://rets.dassheep.tech">Website</a> ·
   <a href="https://rets.dassheep.tech/status">Status</a> ·
   <a href="https://rets.dassheep.tech/roadmap">Roadmap</a> ·
-  <a href="https://rets.dassheep.tech/reference/intro">Engine Reference</a> ·
+  <a href="https://github.com/DasSheep/reTS/wiki">Documentation</a> ·
+  <a href="https://github.com/DasSheep/reTS/wiki/Engine-Reference">Engine Reference</a> ·
   <a href="https://rets.dassheep.tech/devblog">Devblog</a>
 </p>
 
@@ -38,7 +39,7 @@ Open **[rets-web.dassheep.tech](https://rets-web.dassheep.tech)**, pick Tiberian
 Sun, choose **Add game data** and say where your copy comes from, then press
 **Play**. The game data stays in your browser's storage on your device. Network
 play is not available in the browser yet. See the
-[players' guide](https://rets.dassheep.tech/docs/users/overview).
+[players' guide](https://github.com/DasSheep/reTS/wiki/For-players).
 
 ## Playing a desktop release
 
@@ -111,11 +112,12 @@ need evidence, not opinion.
   [issue](https://github.com/DasSheep/reTS/issues) with the map, the steps and,
   if you can, screenshots or a recording from both games.
 - **Code:** open a pull request against `main`.
-- **Documentation:** https://rets.dassheep.tech is the project's documentation for
-  developers and AI agents: [build guide](https://rets.dassheep.tech/docs/guides/build-from-source),
-  [architecture](https://rets.dassheep.tech/docs/architecture/overview),
-  [Engine Reference](https://rets.dassheep.tech/reference/intro) and
-  [llms.txt](https://rets.dassheep.tech/llms.txt). Its source is in `website/`.
+- **Documentation:** the [wiki](https://github.com/DasSheep/reTS/wiki) is the project's documentation for
+  developers and AI agents: [build guide](https://github.com/DasSheep/reTS/wiki/Build-from-source),
+  [architecture](https://github.com/DasSheep/reTS/wiki/Architecture-overview),
+  [Engine Reference](https://github.com/DasSheep/reTS/wiki/Engine-Reference) and
+  [notes for AI agents](https://github.com/DasSheep/reTS/wiki/For-AI-agents). Clone it as markdown with
+  `git clone https://github.com/DasSheep/reTS.wiki.git`. The website's source is in `website/`.
 
 ## Credits
 

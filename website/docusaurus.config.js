@@ -9,7 +9,7 @@ const darkCodeTheme = themes.dracula;
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'reTS',
-  tagline: 'Documentation for reTS, the Tiberian Sun and Red Alert 2 engine rebuilt in Rust',
+  tagline: 'reTS, the Tiberian Sun and Red Alert 2 engine rebuilt in Rust',
   // Compact reTS wordmark, transparent background. SVG is the primary icon
   // (crisp + scalable); the PNG/ICO fallbacks in headTags/static cover the few
   // browsers without SVG-favicon support. All three are the same transparent
@@ -60,24 +60,6 @@ const config = {
     // Diagrams-as-code. Mermaid (dagre default; ELK opt-in per-diagram via
     // %%{init: {"flowchart": {"defaultRenderer": "elk"}}}%% for dense graphs).
     '@docusaurus/theme-mermaid',
-    // Offline, zero-infra client-side search — indexed at build time (right
-    // fit for a static GH-Pages site; no server, unlike Typesense/Algolia).
-    // Covers the docs and Engine Reference instances, the devblog, and pages.
-    [
-      require.resolve('@easyops-cn/docusaurus-search-local'),
-      {
-        hashed: true,
-        language: ['en'],
-        indexDocs: true,
-        indexBlog: true,
-        indexPages: true,
-        docsRouteBasePath: ['docs', 'reference'],
-        docsDir: ['docs', 'reference'],
-        blogRouteBasePath: 'devblog',
-        blogDir: 'blog',
-        highlightSearchTermsOnTargetPage: true,
-      },
-    ],
   ],
 
   i18n: {
@@ -90,10 +72,9 @@ const config = {
       'classic',
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
-        docs: {
-          sidebarPath: require.resolve('./sidebars.js'),
-          editUrl: 'https://github.com/DasSheep/reTS/tree/main/website/',
-        },
+        // The documentation and the Engine Reference live in the GitHub wiki
+        // (https://github.com/DasSheep/reTS/wiki), not on this site.
+        docs: false,
         blog: {
           path: 'blog',
           routeBasePath: 'devblog',
@@ -118,17 +99,6 @@ const config = {
   ],
 
   plugins: [
-    // Engine Reference: how the engine behaves, checked against the current
-    // reTS engine code (re-verified 2026-12-14).
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'reference',
-        path: 'reference',
-        routeBasePath: 'reference',
-        sidebarPath: require.resolve('./sidebarsReference.js'),
-      },
-    ],
     // Responsive/lazy images: wrap with <Image> from '@theme/IdealImage'.
     // Inert for plain markdown images; active in production builds only.
     '@docusaurus/plugin-ideal-image',
@@ -141,9 +111,9 @@ const config = {
     [
       '@signalwire/docusaurus-plugin-llms-txt',
       {
-        siteTitle: 'reTS documentation',
+        siteTitle: 'reTS',
         siteDescription:
-          'reTS is a standalone Rust engine for Tiberian Sun, Firestorm, Red Alert 2 and Yuri\'s Revenge that runs the original games from the player\'s own game data and matches them exactly. This index lists the developer documentation, the Engine Reference (exact engine behaviour per game) and project status. Every page is also available as markdown by adding .md to its URL; machine-readable status is at /status.json.',
+          'reTS is a standalone Rust engine for Tiberian Sun, Firestorm, Red Alert 2 and Yuri\'s Revenge that runs the original games from the player\'s own game data and matches them exactly. This index lists the project pages and devblog; every page is also available as markdown by adding .md to its URL, and machine-readable status is at /status.json. The developer documentation and the Engine Reference are in the GitHub wiki: git clone https://github.com/DasSheep/reTS.wiki.git',
         depth: 2,
         content: {
           includeBlog: true,
@@ -156,7 +126,6 @@ const config = {
             '/devblog/page/**',
             '/devblog/archive',
             '/devblog/authors',
-            '/docs/category/**',
             // Archived July 2026 posts describe the earlier approach; keep
             // them out of the agent index so they are not read as current.
             '/devblog/damage-is-a-pipeline',
@@ -170,8 +139,6 @@ const config = {
           ],
         },
         includeOrder: [
-          '/docs/**',
-          '/reference/**',
           '/status',
           '/roadmap',
           '/faq',
@@ -233,13 +200,9 @@ const config = {
           src: 'img/brand/rets-wordmark-compact.svg',
         },
         items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'docsSidebar',
-            position: 'left',
-            label: 'Docs',
-          },
-          { to: '/reference/intro', label: 'Engine Reference', position: 'left' },
+          { href: 'https://rets-web.dassheep.tech', label: 'Play', position: 'left' },
+          { href: 'https://github.com/DasSheep/reTS/wiki', label: 'Docs', position: 'left' },
+          { href: 'https://github.com/DasSheep/reTS/wiki/Engine-Reference', label: 'Engine Reference', position: 'left' },
           { to: '/status', label: 'Status', position: 'left' },
           { to: '/roadmap', label: 'Roadmap', position: 'left' },
           { to: '/devblog', label: 'Devblog', position: 'left' },
@@ -266,12 +229,12 @@ const config = {
           {
             title: 'Docs',
             items: [
-              { label: 'Introduction', to: '/docs/intro' },
-              { label: 'Build from source', to: '/docs/guides/build-from-source' },
-              { label: 'Architecture', to: '/docs/architecture/overview' },
-              { label: 'Engine Reference', to: '/reference/intro' },
-              { label: 'For AI agents', to: '/docs/ai/using-these-docs' },
-              { label: 'llms.txt', href: 'https://rets.dassheep.tech/llms.txt' },
+              { label: 'Wiki home', href: 'https://github.com/DasSheep/reTS/wiki' },
+              { label: 'For players', href: 'https://github.com/DasSheep/reTS/wiki/For-players' },
+              { label: 'Build from source', href: 'https://github.com/DasSheep/reTS/wiki/Build-from-source' },
+              { label: 'Architecture', href: 'https://github.com/DasSheep/reTS/wiki/Architecture-overview' },
+              { label: 'Engine Reference', href: 'https://github.com/DasSheep/reTS/wiki/Engine-Reference' },
+              { label: 'For AI agents', href: 'https://github.com/DasSheep/reTS/wiki/For-AI-agents' },
             ],
           },
           {
