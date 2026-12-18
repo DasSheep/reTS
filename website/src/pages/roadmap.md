@@ -3,11 +3,15 @@ title: Roadmap
 description: The order reTS is built in, from classic Tiberian Sun to the planned Modern mode.
 ---
 
+import PressArt from '@site/src/components/PressArt';
+
 # Roadmap
 
 reTS is built in a fixed order: each step has to be right before the next one starts.
 
 ## 1. Classic Tiberian Sun and Firestorm (now)
+
+<PressArt width="14rem" items={[{ file: 'ts-logo.png', alt: 'Command & Conquer: Tiberian Sun' }]} />
 
 The original games, reproduced exactly: rules, timing, drawing, sound and interface. Tiberian Sun and
 Firestorm stay separate profiles, because they really do differ. The whole game is playable, from the

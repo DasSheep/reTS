@@ -23,23 +23,11 @@
 .docCard:hover { text-decoration: none; color: inherit; border-color: var(--ifm-color-primary); }
 .docCard h3 { color: var(--ifm-color-primary); }
 
-/* Tiberian Sun press art: box art beside the title logo, faction emblems and CABAL. */
-.game { display: grid; grid-template-columns: minmax(12rem, 20rem) minmax(0, 1fr); gap: 2rem; align-items: start; }
-.boxart { margin: 0; }
-.boxart img { width: 100%; display: block; border-radius: 0.3rem; box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 0.35); }
-.boxart figcaption, .faction figcaption, .westwoodLogo figcaption { font-size: 0.8rem; color: var(--ifm-color-emphasis-700); margin-top: 0.4rem; }
-.gameWords > p { font-size: 1.1rem; line-height: 1.6; }
-.gameLogo { width: min(28rem, 100%); display: block; margin-bottom: 1rem; }
-.factions { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: 1rem; margin: 1.25rem 0; }
-.faction { margin: 0; padding: 1rem; border-radius: 0.5rem; background: var(--ifm-color-emphasis-100); text-align: center; }
-.faction img { height: 7rem; width: 100%; object-fit: contain; display: block; margin-bottom: 0.5rem; }
-.faction figcaption { text-align: left; }
 .westwood { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 2rem; align-items: center; }
 .westwoodLogo { margin: 0; }
 .westwoodLogo img { width: 100%; display: block; }
+.westwoodLogo figcaption { font-size: 0.8rem; color: var(--ifm-color-emphasis-700); margin-top: 0.4rem; }
 @media (max-width: 720px) {
-  .game, .westwood { grid-template-columns: minmax(0, 1fr); }
-  .boxart { max-width: 18rem; margin: 0 auto; }
+  .westwood { grid-template-columns: minmax(0, 1fr); }
   .westwoodLogo { max-width: 10rem; }
 }
-.gameWords > p.small { font-size: 0.9rem; line-height: 1.5; }

@@ -3,6 +3,8 @@ title: FAQ
 description: Can I play reTS, what do I need, and what it is not.
 ---
 
+import PressArt from '@site/src/components/PressArt';
+
 # FAQ
 
 ## Can I play it?
@@ -13,6 +15,8 @@ maps. Network play works in the engine but not yet in the browser. You add your 
 the [devblog](/devblog) will announce it. See [For players](https://github.com/DasSheep/reTS/wiki/For-players).
 
 ## What will I need?
+
+<PressArt width="9rem" items={[{ file: 'ts-boxart.png', alt: 'Command & Conquer: Tiberian Sun box art' }]} />
 
 Your own copy of the game data. reTS ships no game files of any kind: no art, sound, music, video,
 maps or rules. Tiberian Sun and Firestorm were made freeware by EA in 2010; Red Alert 2 and Yuri's

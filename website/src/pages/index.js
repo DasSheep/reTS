@@ -15,11 +15,6 @@ const SHOTS = [
 
 // Official Westwood Studios press art for Tiberian Sun, credited to its owners in every caption.
 const PRESS = '/img/press/tiberian-sun';
-const TS_ART = [
-  ['gdi', 'GDI', 'The Global Defense Initiative.', 'GDI logo'],
-  ['nod', 'Brotherhood of Nod', 'Kane\'s Brotherhood of Nod.', 'Brotherhood of Nod logo'],
-  ['cabal', 'CABAL', 'The Computer Assisted Biologically Augmented Lifeform, Nod\'s AI.', 'CABAL, the Nod AI'],
-];
 const PRESS_CREDIT = 'Official Westwood Studios press art. © Electronic Arts Inc.';
 
 const DOCS = [
@@ -70,32 +65,6 @@ export default function Home() {
               <p>{p.body}</p>
             </div>
           ))}
-        </section>
-
-        <section className={`margin-vert--xl ${styles.game}`}>
-          <figure className={styles.boxart}>
-            <img src={`${PRESS}/ts-boxart.png`} alt="Command & Conquer: Tiberian Sun box art" loading="lazy" />
-            <figcaption>Tiberian Sun box art. {PRESS_CREDIT}</figcaption>
-          </figure>
-          <div className={styles.gameWords}>
-            <img src={`${PRESS}/ts-logo.png`} alt="Command & Conquer: Tiberian Sun" className={styles.gameLogo} />
-            <p>
-              The Second Tiberium War, 2030. GDI and the Brotherhood of Nod fight over a world Tiberium is
-              remaking, and with Firestorm the Nod AI CABAL turns on both. Tiberian Sun and Firestorm are
-              the first games reTS plays end to end.
-            </p>
-            <div className={styles.factions}>
-              {TS_ART.map(([file, name, body, alt]) => (
-                <figure key={file} className={styles.faction}>
-                  <img src={`${PRESS}/${file}.png`} alt={alt} loading="lazy" />
-                  <figcaption><strong>{name}</strong> {body}</figcaption>
-                </figure>
-              ))}
-            </div>
-            <p className={styles.small}>
-              Box art, logos and CABAL: {PRESS_CREDIT} Shown with credit; they are not part of reTS.
-            </p>
-          </div>
         </section>
 
         <section className="margin-vert--xl">

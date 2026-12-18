@@ -6,6 +6,8 @@ authors: [rets-team]
 tags: [status, announcement]
 ---
 
+import PressArt from '@site/src/components/PressArt';
+
 Tiberian Sun and Firestorm are playable, and the first way to play them is in a browser:
 **[rets-web.dassheep.tech](https://rets-web.dassheep.tech)**.
 
@@ -21,6 +23,8 @@ open. The page can be installed as an app, and it starts without a network conne
 The [players' guide](https://github.com/DasSheep/reTS/wiki/For-players) has the details.
 
 ## What is playable
+
+<PressArt width="13rem" items={[{ file: 'gdi.png', alt: 'GDI logo' }, { file: 'nod.png', alt: 'Brotherhood of Nod logo' }]} />
 
 The classic game, from the menus to the score screen: skirmish, both campaigns with their movies,
 saving and loading, and random maps, with the sidebar, radar, voices and music. Network play by IP
