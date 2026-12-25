@@ -1,0 +1,26 @@
+name: Wiki content check
+
+# The documentation lives in the GitHub wiki, which has no checks of its own.
+# Every wiki edit (gollum event) runs the same content check as the website's
+# build, against a fresh clone of the wiki. A failing run means a wiki page
+# needs fixing.
+on:
+  gollum:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Clone the wiki
+        run: git clone --depth 1 "https://github.com/${{ github.repository }}.wiki.git" wiki
+      - name: Content check
+        env:
+          SITE_LEAK_PATTERNS: ${{ secrets.SITE_LEAK_PATTERNS }}
+        run: python3 tools/leak_check.py wiki
